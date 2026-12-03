@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">رائد</string>
+    <string name="app_tagline">منصة التنمية المتكاملة للأطفال والمراهقين</string>
+
+    <!-- Auth & Supabase Connection -->
+    <string name="auth_welcome_title">مرحباً بك في رائد</string>
+    <string name="auth_welcome_subtitle">سجّل دخولك بنفس حساب منصة رائد للمتابعة</string>
+    <string name="auth_email_label">البريد الإلكتروني</string>
+    <string name="auth_password_label">كلمة المرور</string>
+    <string name="auth_login_button">تسجيل الدخول</string>
+    <string name="auth_signup_button">إنشاء حساب جديد</string>
+    <string name="auth_switch_to_signup">ليس لديك حساب؟ أنشئ حساباً جديداً</string>
+    <string name="auth_switch_to_login">لديك حساب بالفعل؟ سجّل الدخول</string>
+    <string name="auth_full_name_label">الاسم الكامل</string>
+    <string name="auth_role_select_label">الدور في المنصة</string>
+    <string name="auth_config_banner_title">اتصال Supabase بانتظار الإعداد</string>
+    <string name="auth_config_banner_body">أضف SUPABASE_URL و SUPABASE_ANON_KEY في لوحة الأسرار (Secrets) في AI Studio، ثم شاركنا أسماء الجداول أو الـ Endpoints لمزامنة بياناتك الحية.</string>
+    <string name="auth_error_empty_fields">يرجى إدخال البريد الإلكتروني وكلمة المرور</string>
+    <string name="auth_error_empty_name">يرجى إدخال الاسم الكامل</string>
+    <string name="logout_action">تسجيل الخروج</string>
+    <string name="refresh_action">تحديث البيانات</string>
+    <string name="switch_role_preview">تبديل مساحة العرض</string>
+
+    <!-- Roles -->
+    <string name="role_student">طالب / شاب</string>
+    <string name="role_parent">ولي أمر</string>
+    <string name="role_coach">مدرب / موجه</string>
+
+    <!-- Navigation Tabs -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_paths">مساري</string>
+    <string name="nav_sessions">الجلسات</string>
+    <string name="nav_achievements">إنجازاتي</string>
+    <string name="nav_children">الأبناء</string>
+    <string name="nav_reports">التقارير</string>
+    <string name="nav_students">الطلاب</string>
+    <string name="nav_schedule">الجدول</string>
+
+    <!-- Pillars -->
+    <string name="pillars_section_title">المحاور الخمسة للتنمية</string>
+    <string name="pillar_psychological">الجانب النفسي</string>
+    <string name="pillar_social">الجانب الاجتماعي</string>
+    <string name="pillar_values_faith">القيم والإيمان</string>
+    <string name="pillar_health">الجانب الصحي</string>
+    <string name="pillar_personal">الجانب الشخصي</string>
+
+    <!-- Student Workspace -->
+    <string name="student_points_label">نقطة</string>
+    <string name="student_streak_label">أيام متتالية</string>
+    <string name="student_next_session_title">جلستك الأسبوعية القادمة</string>
+    <string name="student_daily_challenges_title">تحديات اليوم</string>
+    <string name="student_mark_complete">تم الإنجاز</string>
+    <string name="student_completed_badge">مكتمل</string>
+    <string name="student_paths_empty_title">لا توجد خطوات مسار محملة بعد</string>
+    <string name="student_paths_empty_body">ستظهر هنا مساراتك المخصصة وفق التقييم الأولي فور المزامنة مع قاعدة بيانات Supabase.</string>
+    <string name="student_challenges_empty_title">لا توجد تحديات يومية حالياً</string>
+    <string name="student_challenges_empty_body">سيقوم مدربك بإسناد تحديات جديدة لك قريباً أو يمكنك سحب الشاشة للتحديث.</string>
+    <string name="student_badges_title">الشارات المكتسبة</string>
+    <string name="student_badges_empty">لم تكتسب شارات بعد — أنجز تحدياتك اليومية لفتح أول شارة!</string>
+
+    <!-- Sessions -->
+    <string name="sessions_empty_title">لا توجد جلسات مجدولة</string>
+    <string name="sessions_empty_body">ستظهر مواعيد جلسات الإرشاد الأسبوعية هنا بمجرد جدولتها في المنصة.</string>
+    <string name="session_join_link">انضمام للجلسة</string>
+    <string name="session_notes_title">ملاحظات المدرب</string>
+    <string name="session_status_scheduled">مجدولة</string>
+    <string name="session_status_completed">مكتملة</string>
+    <string name="session_status_cancelled">ملغاة</string>
+
+    <!-- Parent Workspace -->
+    <string name="parent_overview_title">متابعة تقدم الأبناء</string>
+    <string name="parent_select_child">اختر الابن / الابنة</string>
+    <string name="parent_no_children_title">لا يوجد أبناء مرتبطون بهذا الحساب</string>
+    <string name="parent_no_children_body">عند ربط حسابك بحساب أبنائك في Supabase ستظهر تقارير المحاور الخمسة وملخصات الجلسات هنا.</string>
+    <string name="parent_coach_notes_title">تحديثات وملاحظات المدربين</string>
+    <string name="parent_weekly_commitment">الالتزام الأسبوعي</string>
+
+    <!-- Coach Workspace -->
+    <string name="coach_today_sessions_title">جدول الجلسات الفردية</string>
+    <string name="coach_assigned_students_title">الطلاب المسندون</string>
+    <string name="coach_add_note_button">تسجيل ملخص الجلسة</string>
+    <string name="coach_assign_challenge_button">إسناد تحدٍ جديد</string>
+    <string name="coach_note_dialog_title">تحديث ملاحظات الجلسة</string>
+    <string name="coach_note_field_label">ملخص الجلسة والتوصيات</string>
+    <string name="coach_challenge_dialog_title">إسناد تحدٍ يومي للطالب</string>
+    <string name="coach_challenge_title_label">عنوان التحدي</string>
+    <string name="coach_challenge_desc_label">وصف التحدي</string>
+    <string name="coach_challenge_points_label">النقاط</string>
+    <string name="coach_no_students_title">لا يوجد طلاب مسندون حالياً</string>
+    <string name="coach_no_students_body">ستظهر قائمة الطلاب وتقاريرهم عبر المحاور الخمسة فور ربط حساب المدرب ببيانات Supabase.</string>
+    <string name="save_action">حفظ</string>
+    <string name="cancel_action">إلغاء</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_raed_hero">رسم توضيحي لمنصة رائد لتنمية الأطفال والمراهقين</string>
+    <string name="cd_empty_sessions">رسم توضيحي لعدم وجود جلسات مجدولة حالياً</string>
+    <string name="cd_user_avatar">الصورة الشخصية للمستخدم</string>
+
+    <!-- Diagnostics -->
+    <string name="diag_check_button">فحص الاتصال بقاعدة البيانات</string>
+    <string name="diag_dialog_title">حالة الربط مع Supabase</string>
+    <string name="diag_close_action">إغلاق</string>
+    <string name="diag_recheck_action">إعادة الفحص</string>
+    <string name="diag_discovered_tables">الجداول المكتشفة في Supabase</string>
+    <string name="diag_missing_tables">جداول متوقعة غير ظاهرة بعد</string>
+</resources>

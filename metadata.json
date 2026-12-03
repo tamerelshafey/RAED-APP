@@ -1,0 +1,6 @@
+{
+  "name": "رائد",
+  "description": "منصة رائد لتنمية الأطفال والمراهقين - تطبيق الأندرويد المتصل بـ Supabase",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
